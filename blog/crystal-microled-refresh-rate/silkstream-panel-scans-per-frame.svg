@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-labelledby="title desc"><title id="title">Panel scans while one video frame is on screen</title><desc id="desc">Diagram of how many panel scans happen while one video frame is on screen on a Crystal wall. SilkStream scans the full panel at a nominal 384Hz. A 4K frame at 60 frames per second stays on screen for about 16.7 milliseconds, long enough for about 6.4 panel scans. A 1080p frame at 120 frames per second stays on screen for about 8.3 milliseconds, long enough for about 3.2 panel scans. Panel scanning runs independently of incoming video frames.</desc><rect width="800" height="430" fill="#f3f1e9"/>
+<g font-family="Arial, sans-serif" fill="#1c2e28">
+<text x="400" y="42" text-anchor="middle" font-weight="700" font-size="20">Panel scans while one video frame is on screen</text>
+<text x="400" y="66" text-anchor="middle" font-size="14">Crystal Series with SilkStream at a nominal 384Hz full-panel scan refresh</text>
+<text x="40" y="112" font-size="15" font-weight="700">4K at 60 frames per second</text><text x="760" y="112" text-anchor="end" font-size="14">One frame: about 16.7 ms</text>
+<rect x="40" y="124" width="600" height="52" rx="4" fill="#fbfaf5" stroke="#193e32" stroke-width="2"/>
+<rect x="42.0" y="130" width="89.8" height="40" rx="2" fill="#0b6f8f"/>
+<rect x="135.8" y="130" width="89.8" height="40" rx="2" fill="#193e32"/>
+<rect x="229.5" y="130" width="89.8" height="40" rx="2" fill="#0b6f8f"/>
+<rect x="323.2" y="130" width="89.8" height="40" rx="2" fill="#193e32"/>
+<rect x="417.0" y="130" width="89.8" height="40" rx="2" fill="#0b6f8f"/>
+<rect x="510.8" y="130" width="89.8" height="40" rx="2" fill="#193e32"/>
+<rect x="604.5" y="130" width="34.5" height="40" rx="2" fill="#0b6f8f" opacity="0.55"/>
+<text x="660" y="148" font-size="22" font-weight="700" fill="#0b6f8f">6.4</text><text x="660" y="168" font-size="13">panel scans</text>
+<text x="40" y="232" font-size="15" font-weight="700">1080p at 120 frames per second</text><text x="760" y="232" text-anchor="end" font-size="14">One frame: about 8.3 ms</text>
+<rect x="40" y="244" width="300" height="52" rx="4" fill="#fbfaf5" stroke="#193e32" stroke-width="2"/>
+<rect x="42.0" y="250" width="89.8" height="40" rx="2" fill="#0b6f8f"/>
+<rect x="135.8" y="250" width="89.8" height="40" rx="2" fill="#193e32"/>
+<rect x="229.5" y="250" width="89.8" height="40" rx="2" fill="#0b6f8f"/>
+<rect x="323.2" y="250" width="15.8" height="40" rx="2" fill="#193e32" opacity="0.55"/>
+<text x="360" y="268" font-size="22" font-weight="700" fill="#0b6f8f">3.2</text><text x="360" y="288" font-size="13">panel scans</text>
+<rect x="40" y="330" width="720" height="70" rx="6" fill="#e3dfcf" stroke="#9aa59d"/>
+<rect x="60" y="350" width="26" height="14" rx="2" fill="#0b6f8f"/><rect x="88" y="350" width="26" height="14" rx="2" fill="#193e32"/>
+<text x="128" y="362" font-size="14" font-weight="700">Each block is one full scan of the panel</text>
+<text x="60" y="388" font-size="13">The panel keeps scanning at its own pace, whatever frame rate the source sends.</text>
+</g></svg>
