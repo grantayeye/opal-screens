@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 382" width="800" height="382" role="img" aria-labelledby="title desc">
+  <title id="title">One 4K source on two MicroLED wall sizes</title>
+  <desc id="desc">A shared 4K source feeds two 16:9 walls. The centered seat for the 140-inch wall is 13 feet away, with 90 source pixels per degree across about 43 degrees. The centered seat for the 200-inch wall is 14 feet away, with 70 source pixels per degree across about 55 degrees.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="6" refY="4" orient="auto">
+      <path d="M1 1l5 3-5 3" fill="none" stroke="#64d5e7" stroke-width="1.5"/>
+    </marker>
+    <style>
+      text { font-family: Inter, system-ui, sans-serif; fill: #ecf3f6; }
+      .label { font-size: 15px; fill: #b7cbd2; }
+      .heading { font-size: 22px; font-weight: 700; }
+      .result { font-size: 17px; font-weight: 700; fill: #94e6ef; }
+      .wall { stroke: #64d5e7; stroke-width: 6; stroke-linecap: round; }
+      .rays { fill: #173441; stroke: #4b8998; stroke-width: 1.5; }
+      .distance { stroke: #b7cbd2; stroke-width: 1; stroke-dasharray: 4 4; }
+    </style>
+  </defs>
+  <rect width="800" height="382" rx="12" fill="#10171b"/>
+  <rect x="275" y="18" width="250" height="54" rx="8" fill="#18343e" stroke="#43717d"/>
+  <text class="heading" x="400" y="43" text-anchor="middle">One 4K UHD source</text>
+  <text class="label" x="400" y="62" text-anchor="middle">3,840 × 2,160 pixels</text>
+  <g stroke="#64d5e7" stroke-width="1.5" fill="none">
+    <path d="M400 72V87H210V108" marker-end="url(#arrow)"/>
+    <path d="M400 87H590V108" marker-end="url(#arrow)"/>
+  </g>
+
+  <g transform="translate(24 116)">
+    <rect width="372" height="242" rx="8" fill="#172127" stroke="#334852"/>
+    <text class="heading" x="186" y="31" text-anchor="middle">140-inch wall</text>
+    <path class="rays" d="M146 60H226L186 162Z"/>
+    <path class="wall" d="M146 60H226"/>
+    <path class="distance" d="M186 63V155"/>
+    <text class="label" x="226" y="117">13 ft to seat</text>
+    <circle cx="186" cy="162" r="5" fill="#ecf3f6"/>
+    <text class="label" x="186" y="188" text-anchor="middle">43° across the picture</text>
+    <text class="result" x="186" y="219" text-anchor="middle">90 source pixels per degree</text>
+  </g>
+
+  <g transform="translate(404 116)">
+    <rect width="372" height="242" rx="8" fill="#172127" stroke="#334852"/>
+    <text class="heading" x="186" y="31" text-anchor="middle">200-inch wall</text>
+    <path class="rays" d="M129 60H243L186 170Z"/>
+    <path class="wall" d="M129 60H243"/>
+    <path class="distance" d="M186 63V163"/>
+    <text class="label" x="242" y="117">14 ft to seat</text>
+    <circle cx="186" cy="170" r="5" fill="#ecf3f6"/>
+    <text class="label" x="186" y="188" text-anchor="middle">55° across the picture</text>
+    <text class="result" x="186" y="219" text-anchor="middle">70 source pixels per degree</text>
+  </g>
+</svg>
