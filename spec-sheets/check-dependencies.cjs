@@ -43,3 +43,54 @@ test('BiDi parser accepts valid input and rejects invalid input with Zod 4', asy
     message: /userContext/
   });
 });
+
+// CVE-2026-140009 (GHSA-37g9-w4hg-h9qr): a peer that floods pings while not
+// reading must be cut off instead of making ws buffer automatic pongs forever.
+test('ws terminates a ping flood from a peer that stops reading', async () => {
+  const {WebSocket, WebSocketServer} = require('ws');
+  const wss = new WebSocketServer({port: 0, host: '127.0.0.1'});
+  await new Promise(resolve => wss.once('listening', resolve));
+  try {
+    const serverClosed = new Promise(resolve => wss.once('connection', socket => {
+      socket.on('error', () => {});
+      socket.once('close', resolve);
+    }));
+    const client = new WebSocket(`ws://127.0.0.1:${wss.address().port}`);
+    client.on('error', () => {});
+    client.once('open', () => {
+      client.pause();
+      const data = Buffer.alloc(125);
+      (function ping() {
+        client.ping(data, err => { if (!err) setImmediate(ping); });
+      })();
+    });
+    let timer;
+    const timeout = new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error('server kept buffering pongs')), 10000);
+    });
+    try {
+      await Promise.race([serverClosed, timeout]);
+    } finally {
+      clearTimeout(timer);
+      client.terminate();
+    }
+  } finally {
+    await new Promise(resolve => wss.close(resolve));
+  }
+});
+
+test('ws still answers ordinary pings', async () => {
+  const {WebSocket, WebSocketServer} = require('ws');
+  const wss = new WebSocketServer({port: 0, host: '127.0.0.1'});
+  await new Promise(resolve => wss.once('listening', resolve));
+  try {
+    const client = new WebSocket(`ws://127.0.0.1:${wss.address().port}`);
+    await new Promise((resolve, reject) => { client.once('open', resolve); client.once('error', reject); });
+    const pong = new Promise(resolve => client.once('pong', data => resolve(data.toString())));
+    client.ping('qa');
+    assert.equal(await pong, 'qa');
+    client.close();
+  } finally {
+    await new Promise(resolve => wss.close(resolve));
+  }
+});

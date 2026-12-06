@@ -26,3 +26,12 @@ static files and does not execute this Node dependency.
 Run `npm test` here to check early rejection of oversized bounded arrays, sets,
 and maps, ordinary element validation, and BiDi parser compatibility. The patch
 does not impose limits on unbounded schemas or make untrusted rendering safe.
+
+## WebSocket dependency
+
+Puppeteer talks to its local Chrome over the `ws` package. The lockfile pins
+patched ws 8.23.1 within Puppeteer's own `^8.21.3` range, without an override
+(CVE-2026-140009 / GHSA-37g9-w4hg-h9qr, ping flood forcing unbounded pong
+buffering). The only peer is the locally launched browser, so this was not
+reachable from the public site. `npm test` checks that a peer flooding pings
+while not reading is cut off and that ordinary pings still get answered.
