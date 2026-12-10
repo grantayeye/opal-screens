@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 565" role="img">
+<title>Primary bedroom display planning</title>
+<defs>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#70d8e8"/></marker>
+  <pattern id="access" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#719b88" stroke-width="2"/></pattern>
+</defs>
+<style>
+ text{font-family:Inter,Arial,sans-serif;fill:#e4e9ee;font-size:14px}
+ .title{font-size:17px;font-weight:700;fill:#fff}.small{font-size:13px;fill:#bac4cd}.accent{fill:#70d8e8;font-weight:600}
+ .room{stroke:#83919b;stroke-width:1.5;fill:none}.furniture{fill:#333b44;stroke:#9ba5ad;stroke-width:1.4}.wall{stroke:#70d8e8;stroke-width:7;stroke-linecap:butt}
+ .dim{stroke:#70d8e8;stroke-width:1.3;marker-start:url(#arrow);marker-end:url(#arrow);fill:none}.guide{stroke:#70d8e8;stroke-width:1.2;stroke-dasharray:4 4;fill:none}.leader{stroke:#b6c3cc;stroke-width:1;fill:none}
+</style>
+<rect width="400" height="565" rx="10" fill="#151c24"/>
+<g transform="translate(0 0)"><text class="title" x="18" y="28">01 / Side elevation</text>
+<path class="room" d="M28 54V238H365V54"/>
+<path class="wall" d="M354 84V192"/>
+<path class="furniture" d="M41 184H184V211H41Z M36 142H44V226H36Z M180 174H189V226H180Z"/>
+<path d="M47 184L67 156L90 184Z" fill="#8c96a0" stroke="#b6c3cc"/>
+<path class="furniture" d="M51 211V238H55V211M176 211V238H180V211"/>
+<circle cx="76" cy="150" r="11" fill="#99a7b0"/>
+<circle cx="85" cy="146" r="3.8" fill="#70d8e8"/>
+<path class="guide" d="M85 146L350 138M85 146H350"/>
+<path class="leader" d="M91 136L118 105H199"/>
+<text x="122" y="100" class="accent">Relaxed sightline</text>
+<path class="dim" d="M24 146V236"/>
+<path class="leader" d="M85 146H24"/>
+<text class="small" x="42" y="63">Pillow eye height</text>
+<path class="leader" d="M83 70L52 83L25 146"/>
+<path class="dim" d="M391 85V191"/>
+<text class="accent" x="380" y="142" transform="rotate(-90 380 142)" text-anchor="middle">Image height</text>
+<path class="leader" d="M185 174L218 204"/>
+<text class="small" x="204" y="219">Footboard clearance</text>
+<text class="small" x="34" y="263">Test position with the actual bed and pillows.</text></g>
+<g transform="translate(0 282)"><text class="title" x="18" y="28">02 / Floor plan</text>
+<rect class="room" x="28" y="49" width="338" height="190" rx="2"/>
+<path class="wall" d="M357 74V214"/>
+<rect x="305" y="63" width="49" height="158" fill="url(#access)" opacity=".75" stroke="#719b88" stroke-dasharray="4 4"/>
+<rect class="furniture" x="46" y="96" width="144" height="115" rx="4"/>
+<rect x="52" y="104" width="38" height="45" rx="6" fill="#75818a"/><rect x="52" y="158" width="38" height="45" rx="6" fill="#75818a"/>
+<path d="M96 97V210" stroke="#a4afb7"/>
+<circle cx="72" cy="128" r="4" fill="#70d8e8"/><circle cx="72" cy="180" r="4" fill="#70d8e8"/>
+<path class="dim" d="M76 128H352"/>
+<text class="accent" x="208" y="120" text-anchor="middle">Viewing distance</text>
+<path class="guide" d="M76 180L353 149"/>
+<rect class="furniture" x="218" y="191" width="49" height="32" rx="8"/>
+<path class="guide" d="M243 196L354 150"/>
+<text class="small" x="210" y="185">Chair</text>
+<path class="leader" d="M334 64V45H285"/>
+<text class="small" x="282" y="40" text-anchor="end">Service access</text>
+<text class="small" x="34" y="263">Confirm clearances with your integrator.</text></g>
+<path d="M18 281H382" stroke="#465562"/>
+</svg>
