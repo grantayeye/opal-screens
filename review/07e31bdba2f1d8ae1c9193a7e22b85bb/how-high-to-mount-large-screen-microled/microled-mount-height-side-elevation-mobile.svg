@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="299" viewBox="0 0 360 299">
+  <title>MicroLED wall mounting height in side elevation</title>
+  <desc>The sofa, riser row and bar stool have horizontal eye lines. The angle above the sofa eye line reaches the top of the image. The image center and bottom edge are marked.</desc>
+  <rect width="360" height="299" rx="8" fill="#121c21"/>
+  <rect x="1" y="1" width="358" height="297" rx="7" fill="none" stroke="#34474e"/>
+
+  <g font-family="Arial, sans-serif" font-size="14" font-weight="bold">
+    <text x="14" y="27" fill="#f5f7f8" font-size="16">Mounting height in side elevation</text>
+    <text x="14" y="52" fill="#9ac9ff">Bar stool</text>
+    <text x="124" y="52" fill="#c9b9f3">Riser row</text>
+    <text x="238" y="52" fill="#8bdaca">Sofa</text>
+  </g>
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M14 63H45" stroke="#9ac9ff" stroke-dasharray="2 5"/>
+    <path d="M124 63h33" stroke="#c9b9f3" stroke-dasharray="7 4"/>
+    <path d="M238 63h34" stroke="#8bdaca" stroke-dasharray="10 4 2 4"/>
+  </g>
+
+  <g fill="none" stroke="#667e85" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 260H263V86"/>
+    <path d="M65 260v-19h48v19" fill="#253840"/>
+    <path d="M22 210h26m-21 0-4 50m20-50 4 50m-22-18h20"/>
+    <path d="M71 211l6 14h23l7-6v22m-25-16v16"/>
+    <path d="M119 228q0-5 5-5h12v13h24q5 0 5 5v19h-46z" fill="#253840"/>
+  </g>
+
+  <path d="M261 100V223" stroke="#a2e8dc" stroke-width="6"/>
+  <g fill="none" stroke-width="1.5" stroke-linecap="round">
+    <path d="M36 129H258" stroke="#9ac9ff" stroke-dasharray="2 5"/>
+    <path d="M87 153H258" stroke="#c9b9f3" stroke-dasharray="7 4"/>
+    <path d="M135 191H258" stroke="#8bdaca" stroke-dasharray="10 4 2 4"/>
+  </g>
+  <path d="M135 191L261 100M167 191a32 32 0 0 0-6-19M167 201l6-10" fill="none" stroke="#ffd890" stroke-width="2"/>
+  <circle cx="36" cy="129" r="3.5" fill="#9ac9ff"/>
+  <circle cx="87" cy="153" r="3.5" fill="#c9b9f3"/>
+  <circle cx="135" cy="191" r="3.5" fill="#8bdaca"/>
+  <g fill="#a2e8dc">
+    <circle cx="261" cy="100" r="3.5"/>
+    <circle cx="261" cy="161.5" r="3.5"/>
+    <circle cx="261" cy="223" r="3.5"/>
+  </g>
+  <path d="M261 100h9m-9 61.5h9m-9 61.5h9" fill="none" stroke="#a2e8dc"/>
+
+  <g font-family="Arial, sans-serif" font-size="13">
+    <text x="274" y="105" fill="#f2f7f7">Top of image</text>
+    <text x="274" y="166" fill="#f2f7f7">Image center</text>
+    <text x="274" y="228" fill="#f2f7f7">Bottom edge</text>
+    <text x="164" y="216" fill="#ffd890">Upward angle</text>
+    <text x="14" y="282" fill="#bdcbd0">Finished floor</text>
+  </g>
+</svg>
