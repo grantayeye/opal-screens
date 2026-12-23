@@ -2373,8 +2373,8 @@
         btn.style.background = '#ef4444';
         btn.disabled = false;
         // Reset Turnstile widget on error
-        if (window.turnstile && turnstile.dataset.widgetId) {
-          window.turnstile.reset(turnstile.dataset.widgetId);
+        if (window.turnstile && turnstile) {
+          window.turnstile.reset(turnstile);
         }
         setTimeout(() => {
           btn.innerHTML = 'Send Message <span class="btn-arrow">→</span>';

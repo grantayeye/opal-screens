@@ -4,7 +4,9 @@ const path = require('node:path');
 const {execFileSync} = require('node:child_process');
 const puppeteer = require('../spec-sheets/node_modules/puppeteer');
 const root = path.resolve(__dirname, '..');
-const baseline = execFileSync('git', ['show', 'cb88a4e:index.html'], {cwd:root, encoding:'utf8'});
+// The one intended script change since then: a failed send resets the verification widget by its element.
+const baseline = execFileSync('git', ['show', 'cb88a4e:index.html'], {cwd:root, encoding:'utf8'})
+  .replace('turnstile.dataset.widgetId) {','turnstile) {').replace('reset(turnstile.dataset.widgetId)','reset(turnstile)');
 const output = process.env.OPAL_QA_OUTPUT;
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
@@ -20,7 +22,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
     page.on('request', async request => {
       const url = new URL(request.url());
       if (url.hostname === 'challenges.cloudflare.com') {
-        return request.respond({status:200,contentType:'application/javascript',body:'window.turnstile={reset(){}};'});
+        return request.respond({status:200,contentType:'application/javascript',body:'window.turnstileResets=[];window.turnstile={reset(w){turnstileResets.push(w);}};'});
       }
       if (request.method() === 'POST') {
         posts.push({url:request.url(),body:JSON.parse(request.postData())});
@@ -122,6 +124,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
     assert.equal(posts.length,1);assert.equal(posts[0].url,'https://atools-api.gamma.tech/functions/opalContact');
     assert.equal(posts[0].body['cf-turnstile-response'],'test-only-token');assert('_honey' in posts[0].body);assert(posts[0].body._elapsed>0);
     assert.equal(await page.$eval('form button',n=>n.disabled),false);
+    assert(await page.evaluate(()=>turnstileResets.length===1&&turnstileResets[0]===document.querySelector('.cf-turnstile')),'A failed send resets the verification once');
     responseMode='success';
     await Promise.all([page.waitForNavigation({waitUntil:'networkidle0'}),page.$eval('form',n=>n.dispatchEvent(new Event('submit',{bubbles:true,cancelable:true})))]);
     assert.equal(new URL(page.url()).pathname,'/thanks.html');
