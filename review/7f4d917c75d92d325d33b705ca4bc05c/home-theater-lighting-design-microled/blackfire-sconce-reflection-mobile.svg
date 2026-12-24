@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="568" viewBox="0 0 360 568" role="img" aria-labelledby="title description">
+  <title id="title">One sconce, two screen surfaces</title>
+  <desc id="description">In identical room plans, the glossy screen reflects the wall sconce toward the seat. BlackFire absorbs incoming light and strongly suppresses the mirror-like reflection.</desc>
+  <defs>
+    <marker id="incoming" viewBox="0 0 9 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L9 4 0 8z" fill="#ffc88b"/>
+    </marker>
+    <marker id="reflected" viewBox="0 0 9 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L9 4 0 8z" fill="#e4f4ff"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Inter, Arial, sans-serif; }
+    .heading { font-size: 20px; font-weight: 700; }
+    .label { fill: #c9d3de; font-size: 15px; }
+    .result { fill: #f2f5f8; font-size: 16px; font-weight: 700; }
+  </style>
+  <rect x="0.5" y="0.5" width="359" height="567" rx="12" fill="#101318" stroke="#333d45"/>
+
+  <g transform="translate(8 15)">
+    <rect x="0.5" y="0.5" width="343" height="249" rx="12" fill="#15191f" stroke="#39434c"/>
+    <path d="M17 49H327" stroke="#39434c"/>
+    <text x="17" y="32" class="heading" fill="#8399ac">Glossy screen</text>
+    <path d="M33 206V66H307" fill="none" stroke="#4e5e67" stroke-width="1.5"/>
+    <rect x="34" y="88" width="8" height="96" rx="2" fill="#7e9ab0" stroke="#8399ac" stroke-width="2"/>
+    <path d="M138 98L44 135" fill="none" stroke="#ffc88b" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#incoming)"/>
+    <path d="M42 136L166 184" fill="none" stroke="#e4f4ff" stroke-width="2.4" marker-end="url(#reflected)"/><circle cx="42" cy="136" r="4" fill="#e4f4ff"/>
+    <path d="M131 66h18v10q0 8-9 10q-9-2-9-10z" fill="#ffc88b"/>
+    <text x="159" y="86" class="label">Wall sconce</text>
+    <path d="M179 168h14q8 0 8 8v20q0 8-8 8h-14q-5 0-5-5v-26q0-5 5-5z" fill="#243039" stroke="#93aab9" stroke-width="1.5"/>
+    <path d="M193 168v36M179 168v-3m0 39v3" stroke="#93aab9" stroke-width="1.5"/>
+    <text x="211" y="191" class="label">Seat</text>
+    <text x="17" y="221" class="result">Mirror-like reflection reaches the seat</text>
+    <text x="17" y="239" class="label">The sconce appears in the image</text>
+  </g>
+  <g transform="translate(8 278)">
+    <rect x="0.5" y="0.5" width="343" height="249" rx="12" fill="#15191f" stroke="#39434c"/>
+    <path d="M17 49H327" stroke="#39434c"/>
+    <text x="17" y="32" class="heading" fill="#45c5cc">BlackFire surface</text>
+    <path d="M33 206V66H307" fill="none" stroke="#4e5e67" stroke-width="1.5"/>
+    <rect x="34" y="88" width="8" height="96" rx="2" fill="#151d20" stroke="#45c5cc" stroke-width="2"/>
+    <path d="M138 98L44 135" fill="none" stroke="#ffc88b" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#incoming)"/>
+    <path d="M42 136l19 8" fill="none" stroke="#83e4e6" stroke-width="2" stroke-dasharray="3 5"/><circle cx="42" cy="136" r="4" fill="#83e4e6"/><circle cx="42" cy="136" r="8" fill="none" stroke="#83e4e6"/>
+    <path d="M131 66h18v10q0 8-9 10q-9-2-9-10z" fill="#ffc88b"/>
+    <text x="159" y="86" class="label">Wall sconce</text>
+    <path d="M179 168h14q8 0 8 8v20q0 8-8 8h-14q-5 0-5-5v-26q0-5 5-5z" fill="#243039" stroke="#93aab9" stroke-width="1.5"/>
+    <path d="M193 168v36M179 168v-3m0 39v3" stroke="#93aab9" stroke-width="1.5"/>
+    <text x="211" y="191" class="label">Seat</text>
+    <text x="17" y="221" class="result">Light absorbed at the surface</text>
+    <text x="17" y="239" class="label">Mirror-like reflection strongly suppressed</text>
+  </g>
+  <g transform="translate(25 551)">
+    <path d="M0 -5h22" stroke="#ffc88b" stroke-width="2.4" stroke-dasharray="6 4"/>
+    <text x="29" y="0" class="label">Incoming light</text>
+    <path d="M155 -5h22" stroke="#e4f4ff" stroke-width="2.4"/>
+    <text x="184" y="0" class="label">Reflected light</text>
+  </g>
+</svg>
