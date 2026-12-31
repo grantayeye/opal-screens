@@ -4,9 +4,10 @@
       <stop stop-color="#31555e"/>
       <stop offset="1" stop-color="#17343c"/>
     </linearGradient>
-    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="3" markerHeight="3" orient="auto-start-reverse">
       <path d="M0 0 7 3.5 0 7Z" fill="#9ceaf3"/>
     </marker>
+    <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#4d463e"/><path d="M0 0H4M0 2H4" stroke="#5d554b" stroke-width=".7"/></pattern>
   </defs>
   <rect width="360" height="390" rx="8" fill="#141514"/>
   <g font-family="Arial, sans-serif">
@@ -14,15 +15,15 @@
     <text x="344" y="30" fill="#cbc4b8" font-size="14" text-anchor="end">Schematic</text>
 
     <path d="M12 85H348V271H12Z" fill="#282723"/>
-    <path d="M12 85H60V222H12Z M300 85H348V222H300Z" fill="#674c37"/>
-    <path d="M18 91H54V222H18Z M306 91H342V222H306Z" fill="#2f251e"/>
+    <path d="M12 85H40V222H12Z M320 85H348V222H320Z" fill="#674c37"/>
+    <path d="M16 91H36V222H16Z M324 91H344V222H324Z" fill="#2f251e"/>
     <g stroke="#c49a73" stroke-width="2">
-      <path d="M18 119H54 M18 150H54 M18 180H54 M18 222H54"/>
-      <path d="M306 119H342 M306 150H342 M306 180H342 M306 222H342"/>
+      <path d="M16 119H36 M16 150H36 M16 180H36 M16 222H36"/>
+      <path d="M324 119H344 M324 150H344 M324 180H344 M324 222H344"/>
     </g>
 
     <path d="M12 232H348V271H12Z" fill="#916d50" stroke="#bb9471"/>
-    <path d="M60 232V271 M114 232V271 M180 232V271 M246 232V271 M300 232V271" stroke="#4a3628"/>
+    <path d="M64 232V271 M118 232V271 M242 232V271 M296 232V271" stroke="#4a3628"/>
 
     <rect x="70" y="85" width="220" height="123.75" fill="url(#picture)"/>
     <path d="M70 184 118 153 154 171 210 145 290 182V208.75H70Z" fill="#14323b" opacity=".7"/>
@@ -32,23 +33,25 @@
       <text x="180" y="173" fill="#d1edf0" font-size="16">for front service</text>
     </g>
 
-    <g fill="#24414a" stroke="#9ceaf3" stroke-dasharray="3 2">
-      <rect x="22" y="189" width="28" height="23" rx="2"/>
-      <rect x="310" y="189" width="28" height="23" rx="2"/>
-      <rect x="153" y="238" width="54" height="19" rx="2"/>
+    <g fill="url(#cloth)" stroke="#c49a73" stroke-width="1.5">
+      <rect x="42" y="86" width="18" height="122"/>
+      <rect x="300" y="86" width="18" height="122"/>
+      <rect x="121" y="235" width="118" height="33"/>
     </g>
-    <g fill="#d8f8fc" font-size="11" font-weight="700" text-anchor="middle">
-      <text x="36" y="204">L</text>
-      <text x="324" y="204">R</text>
-      <text x="180" y="251">CENTER</text>
+    <g fill="#29251f" stroke="#9ceaf3" stroke-width="1.2">
+      <circle cx="51" cy="134" r="6"/><circle cx="51" cy="147" r="2.5"/><circle cx="51" cy="160" r="6"/>
+      <circle cx="309" cy="134" r="6"/><circle cx="309" cy="147" r="2.5"/><circle cx="309" cy="160" r="6"/>
+      <circle cx="154" cy="251.5" r="11"/><circle cx="180" cy="251.5" r="4"/><circle cx="206" cy="251.5" r="11"/>
     </g>
 
     <g stroke="#9ceaf3" stroke-width="1.2" fill="none">
-      <path d="M61 103H69 M291 103H299 M270 211V230" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
-      <path d="M65 98V72H295V98 M180 67V72 M36 119V77H42V67"/>
+      <path d="M61 103H69" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M291 103H299" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M270 211V230" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M65 98V72H295V98 M180 67V72 M28 119V77H42V67"/>
       <path d="M270 220H288V279H235V298"/>
-      <path d="M36 213H4V282H38V298 M324 213H355V282H322V298"/>
-      <path d="M180 257V335 M119 258V298"/>
+      <path d="M51 200V227H4V282H38V298 M309 200V227H355V282H322V298"/>
+      <path d="M180 262V335 M104 258V290H119V298"/>
     </g>
     <g fill="#f7eee2" font-size="14" text-anchor="middle">
       <text x="16" y="62" text-anchor="start">Shelf lines</text>

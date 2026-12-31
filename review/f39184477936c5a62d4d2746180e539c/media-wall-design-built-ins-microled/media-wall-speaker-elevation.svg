@@ -7,6 +7,7 @@
     <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
       <path d="M0 0 7 3.5 0 7Z" fill="#9ceaf3"/>
     </marker>
+    <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#4d463e"/><path d="M0 0H4M0 2H4" stroke="#5d554b" stroke-width=".7"/></pattern>
   </defs>
   <rect width="820" height="400" rx="8" fill="#141514"/>
   <g font-family="Arial, sans-serif">
@@ -14,37 +15,39 @@
     <text x="792" y="35" fill="#cbc4b8" font-size="14" text-anchor="end">Schematic</text>
 
     <path d="M50 55H770V340H50Z" fill="#282723"/>
-    <path d="M52 55H187V280H52Z M633 55H768V280H633Z" fill="#674c37"/>
-    <path d="M62 65H177V279H62Z M643 65H758V279H643Z" fill="#2f251e"/>
+    <path d="M52 55H146V280H52Z M674 55H768V280H674Z" fill="#674c37"/>
+    <path d="M62 65H136V279H62Z M684 65H758V279H684Z" fill="#2f251e"/>
     <g stroke="#c49a73" stroke-width="3">
-      <path d="M62 109H177 M62 157H177 M62 207H177 M62 279H177"/>
-      <path d="M643 109H758 M643 157H758 M643 207H758 M643 279H758"/>
+      <path d="M62 109H136 M62 157H136 M62 207H136 M62 279H136"/>
+      <path d="M684 109H758 M684 157H758 M684 207H758 M684 279H758"/>
     </g>
 
     <path d="M52 294H768V339H52Z" fill="#916d50" stroke="#bb9471"/>
-    <path d="M187 294V339 M298.5 294V339 M410 294V339 M521.5 294V339 M633 294V339" stroke="#4a3628"/>
+    <path d="M175 294V339 M298 294V339 M522 294V339 M645 294V339" stroke="#4a3628"/>
 
     <rect x="208" y="55" width="404" height="227.25" fill="url(#picture)"/>
     <path d="M208 232 296 183 369 213 486 169 612 231V282.25H208Z" fill="#14323b" opacity=".7"/>
     <text x="410" y="146" fill="#f3fbfc" font-size="23" font-weight="700" text-anchor="middle">MicroLED picture</text>
     <text x="410" y="172" fill="#d1edf0" font-size="16" text-anchor="middle">Keep full face clear for front service</text>
 
-    <g fill="#24414a" stroke="#9ceaf3" stroke-dasharray="4 3">
-      <rect x="98" y="233" width="43" height="32" rx="3"/>
-      <rect x="679" y="233" width="43" height="32" rx="3"/>
-      <rect x="373" y="300" width="74" height="22" rx="3"/>
+    <g fill="url(#cloth)" stroke="#c49a73" stroke-width="2">
+      <rect x="150" y="56" width="38" height="225"/>
+      <rect x="632" y="56" width="38" height="225"/>
+      <rect x="302" y="297" width="216" height="39"/>
     </g>
-    <g fill="#d8f8fc" font-size="11" font-weight="700" text-anchor="middle">
-      <text x="119.5" y="253">LEFT</text>
-      <text x="700.5" y="253">RIGHT</text>
-      <text x="410" y="315">CENTER</text>
+    <g fill="#29251f" stroke="#9ceaf3" stroke-width="1.5">
+      <circle cx="169" cy="146" r="13"/><circle cx="169" cy="169" r="5"/><circle cx="169" cy="192" r="13"/>
+      <circle cx="651" cy="146" r="13"/><circle cx="651" cy="169" r="5"/><circle cx="651" cy="192" r="13"/>
+      <circle cx="372" cy="316.5" r="14"/><circle cx="410" cy="316.5" r="5"/><circle cx="448" cy="316.5" r="14"/>
     </g>
 
     <g stroke="#9ceaf3" stroke-width="1.2" fill="none">
-      <path d="M189 99H206 M614 99H631 M568 283.5V292.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M189 99H206" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M614 99H631" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M568 283.5V292.5" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
       <path d="M197.5 94V45H313 M622.5 94V45H507 M568 292V346H623V360"/>
-      <path d="M90 157H30V349H54 M119.5 266V342H147V355 M700.5 266V342H751V355"/>
-      <path d="M410 323V355 M249 319V355"/>
+      <path d="M90 157H30V349H54 M169 268V342H147V355 M651 268V342H751V355"/>
+      <path d="M410 326V355 M249 319V355"/>
     </g>
     <g fill="#f7eee2" font-size="14" text-anchor="middle">
       <text x="410" y="44" fill="#c2f3f8">Edge clearance</text>
