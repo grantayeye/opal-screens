@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 390" width="360" height="390">
+  <defs>
+    <linearGradient id="picture" x2="1" y2="1">
+      <stop stop-color="#31555e"/>
+      <stop offset="1" stop-color="#17343c"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 7 3.5 0 7Z" fill="#9ceaf3"/>
+    </marker>
+  </defs>
+  <rect width="360" height="390" rx="8" fill="#141514"/>
+  <g font-family="Arial, sans-serif">
+    <text x="16" y="30" fill="#f7eee2" font-size="19" font-weight="700">Front elevation</text>
+    <text x="344" y="30" fill="#cbc4b8" font-size="14" text-anchor="end">Schematic</text>
+
+    <path d="M12 85H348V271H12Z" fill="#282723"/>
+    <path d="M12 85H60V222H12Z M300 85H348V222H300Z" fill="#674c37"/>
+    <path d="M18 91H54V222H18Z M306 91H342V222H306Z" fill="#2f251e"/>
+    <g stroke="#c49a73" stroke-width="2">
+      <path d="M18 119H54 M18 150H54 M18 180H54 M18 222H54"/>
+      <path d="M306 119H342 M306 150H342 M306 180H342 M306 222H342"/>
+    </g>
+
+    <path d="M12 232H348V271H12Z" fill="#916d50" stroke="#bb9471"/>
+    <path d="M60 232V271 M114 232V271 M180 232V271 M246 232V271 M300 232V271" stroke="#4a3628"/>
+
+    <rect x="70" y="85" width="220" height="123.75" fill="url(#picture)"/>
+    <path d="M70 184 118 153 154 171 210 145 290 182V208.75H70Z" fill="#14323b" opacity=".7"/>
+    <g text-anchor="middle">
+      <text x="180" y="129" fill="#f3fbfc" font-size="19" font-weight="700">MicroLED picture</text>
+      <text x="180" y="153" fill="#d1edf0" font-size="16">Keep full face clear</text>
+      <text x="180" y="173" fill="#d1edf0" font-size="16">for front service</text>
+    </g>
+
+    <g fill="#24414a" stroke="#9ceaf3" stroke-dasharray="3 2">
+      <rect x="22" y="189" width="28" height="23" rx="2"/>
+      <rect x="310" y="189" width="28" height="23" rx="2"/>
+      <rect x="153" y="238" width="54" height="19" rx="2"/>
+    </g>
+    <g fill="#d8f8fc" font-size="11" font-weight="700" text-anchor="middle">
+      <text x="36" y="204">L</text>
+      <text x="324" y="204">R</text>
+      <text x="180" y="251">CENTER</text>
+    </g>
+
+    <g stroke="#9ceaf3" stroke-width="1.2" fill="none">
+      <path d="M61 103H69 M291 103H299 M270 211V230" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+      <path d="M65 98V72H295V98 M180 67V72 M36 119V77H42V67"/>
+      <path d="M270 220H288V279H235V298"/>
+      <path d="M36 213H4V282H38V298 M324 213H355V282H322V298"/>
+      <path d="M180 257V335 M119 258V298"/>
+    </g>
+    <g fill="#f7eee2" font-size="14" text-anchor="middle">
+      <text x="16" y="62" text-anchor="start">Shelf lines</text>
+      <text x="180" y="62">Edge clearance</text>
+      <text x="38" y="314">Left</text>
+      <text x="38" y="332">speaker</text>
+      <text x="119" y="314">Low</text>
+      <text x="119" y="332">cabinet</text>
+      <text x="235" y="314">Lower</text>
+      <text x="235" y="332">clearance</text>
+      <text x="322" y="314">Right</text>
+      <text x="322" y="332">speaker</text>
+      <text x="180" y="358" font-size="15">Optional center speaker</text>
+    </g>
+  </g>
+</svg>
