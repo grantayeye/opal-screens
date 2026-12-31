@@ -7,7 +7,7 @@
     <marker id="arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
       <path d="M0 0 7 3.5 0 7Z" fill="#9ceaf3"/>
     </marker>
-    <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#4d463e"/><path d="M0 0H4M0 2H4" stroke="#5d554b" stroke-width=".7"/></pattern>
+    <pattern id="cloth" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#a89c89"/><path d="M0 0H4M0 2H4" stroke="#968a78" stroke-width=".7"/></pattern>
   </defs>
   <rect width="820" height="400" rx="8" fill="#141514"/>
   <g font-family="Arial, sans-serif">
@@ -23,7 +23,7 @@
     </g>
 
     <path d="M52 294H768V339H52Z" fill="#916d50" stroke="#bb9471"/>
-    <path d="M175 294V339 M298 294V339 M522 294V339 M645 294V339" stroke="#4a3628"/>
+    <path d="M175 294V339 M298 294V339 M410 294V339 M522 294V339 M645 294V339" stroke="#4a3628"/>
 
     <rect x="208" y="55" width="404" height="227.25" fill="url(#picture)"/>
     <path d="M208 232 296 183 369 213 486 169 612 231V282.25H208Z" fill="#14323b" opacity=".7"/>
@@ -33,12 +33,11 @@
     <g fill="url(#cloth)" stroke="#c49a73" stroke-width="2">
       <rect x="150" y="56" width="38" height="225"/>
       <rect x="632" y="56" width="38" height="225"/>
-      <rect x="302" y="297" width="216" height="39"/>
     </g>
-    <g fill="#29251f" stroke="#9ceaf3" stroke-width="1.5">
+    <g fill="none" stroke="#17343c" stroke-width="1.5" stroke-dasharray="4 3">
       <circle cx="169" cy="146" r="13"/><circle cx="169" cy="169" r="5"/><circle cx="169" cy="192" r="13"/>
       <circle cx="651" cy="146" r="13"/><circle cx="651" cy="169" r="5"/><circle cx="651" cy="192" r="13"/>
-      <circle cx="372" cy="316.5" r="14"/><circle cx="410" cy="316.5" r="5"/><circle cx="448" cy="316.5" r="14"/>
+      <rect x="350" y="302" width="120" height="29" rx="3"/>
     </g>
 
     <g stroke="#9ceaf3" stroke-width="1.2" fill="none">
